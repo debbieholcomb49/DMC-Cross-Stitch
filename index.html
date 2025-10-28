@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prompt Enhancer - Improve Your AI Prompts</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Prompt Enhancer</h1>
+            <p class="tagline">Transform your basic prompts into detailed, effective AI instructions</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <div class="section-header">
+                    <h2>Original Prompt</h2>
+                    <button class="btn-secondary" id="pasteBtn" title="Paste from clipboard">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6zM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2z"/>
+                        </svg>
+                        Paste
+                    </button>
+                </div>
+                <textarea
+                    id="inputPrompt"
+                    placeholder="Enter your basic prompt here... For example: 'Write a story about a cat'"
+                    rows="6"
+                ></textarea>
+            </div>
+
+            <div class="enhancement-options">
+                <h3>Enhancement Options</h3>
+                <div class="options-grid">
+                    <label class="option-item">
+                        <input type="checkbox" id="addContext" checked>
+                        <span>Add Context</span>
+                    </label>
+                    <label class="option-item">
+                        <input type="checkbox" id="addStructure" checked>
+                        <span>Add Structure</span>
+                    </label>
+                    <label class="option-item">
+                        <input type="checkbox" id="addExamples" checked>
+                        <span>Include Examples</span>
+                    </label>
+                    <label class="option-item">
+                        <input type="checkbox" id="addConstraints" checked>
+                        <span>Add Constraints</span>
+                    </label>
+                    <label class="option-item">
+                        <input type="checkbox" id="addTone">
+                        <span>Specify Tone</span>
+                    </label>
+                    <label class="option-item">
+                        <input type="checkbox" id="addFormat">
+                        <span>Output Format</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="btn-primary" id="enhanceBtn">
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                        <path d="M8 4a.5.5 0 0 1 .5.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3A.5.5 0 0 1 8 4z"/>
+                    </svg>
+                    Enhance Prompt
+                </button>
+                <button class="btn-secondary" id="clearBtn">Clear</button>
+            </div>
+
+            <div class="output-section" id="outputSection" style="display: none;">
+                <div class="section-header">
+                    <h2>Enhanced Prompt</h2>
+                    <button class="btn-primary" id="copyBtn" title="Copy to clipboard">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                            <path d="M4 2a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V2zm2-1a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1V2a1 1 0 0 0-1-1H6zM2 5a1 1 0 0 0-1 1v8a1 1 0 0 0 1 1h8a1 1 0 0 0 1-1v-1h1v1a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1v1H2z"/>
+                        </svg>
+                        Copy
+                    </button>
+                </div>
+                <div id="outputPrompt" class="output-content"></div>
+                <div class="copy-notification" id="copyNotification">Copied to clipboard!</div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Tips: Be specific, provide context, and include examples for best results</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

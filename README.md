@@ -1,8 +1,71 @@
-# Prompt Enhancer
+# DMC-Cross-Stitch Web Applications
 
-A modern, user-friendly web application that transforms basic AI prompts into detailed, effective instructions. Perfect for getting better results from AI assistants, chatbots, and language models.
+A collection of modern, user-friendly web applications for productivity and image processing. All applications are built with pure HTML, CSS, and JavaScript - no dependencies or build process required.
 
-## Features
+## Applications
+
+### 1. Batch Image Converter
+Convert color images to pure black & white (binary) without gray shading or shadows. Perfect for creating high-contrast images, line art, and cross-stitch patterns.
+
+**[Open Image Converter](image-converter.html)**
+
+### 2. Prompt Enhancer
+Transform basic AI prompts into detailed, effective instructions. Perfect for getting better results from AI assistants, chatbots, and language models.
+
+**[Open Prompt Enhancer](index.html)**
+
+---
+
+## Batch Image Converter
+
+### Features
+
+- **Pure Binary Conversion**: Converts images to pure black & white (no grayscale)
+- **Batch Processing**: Convert multiple images at once
+- **Adjustable Threshold**: Fine-tune the black/white conversion point (0-255)
+- **Multiple Formats**: Export as PNG (best quality) or JPEG (smaller size)
+- **Drag & Drop**: Easy file upload with drag and drop support
+- **Live Preview**: See thumbnails before conversion
+- **Individual/Batch Download**: Download images one by one or all at once
+- **Client-Side Processing**: All processing happens in your browser - images never leave your device
+- **No Dependencies**: Pure HTML, CSS, and JavaScript
+
+### Quick Start
+
+1. Open `image-converter.html` in your web browser
+2. Drag and drop images or click to upload
+3. Adjust the threshold slider (default: 128)
+4. Click "Convert All"
+5. Download your converted images
+
+### How It Works
+
+The converter uses a binary thresholding algorithm:
+1. Each pixel is converted to grayscale using the luminosity method
+2. If the grayscale value is greater than the threshold, the pixel becomes white (255)
+3. If the grayscale value is less than or equal to the threshold, the pixel becomes black (0)
+4. Result: Pure black & white image with no gray tones
+
+### Threshold Guide
+
+- **Lower values (0-100)**: More white, less black - good for light images
+- **Medium values (100-150)**: Balanced conversion - good for most images
+- **Higher values (150-255)**: More black, less white - good for dark images
+
+### Use Cases
+
+- **Cross-Stitch Patterns**: Create simple black & white patterns
+- **Line Art**: Convert photos to line art style
+- **Logos**: Create high-contrast logos
+- **Screen Printing**: Prepare images for screen printing
+- **Silhouettes**: Create silhouette effects
+- **Coloring Pages**: Generate coloring page templates
+
+---
+
+## Prompt Enhancer
+
+### Features
 
 - **Intelligent Prompt Enhancement**: Automatically improves your prompts with context, structure, and best practices
 - **Customizable Options**: Choose which enhancements to apply:
@@ -82,21 +145,25 @@ Organize your response using this structure:
 
 ```
 DMC-Cross-Stitch/
-├── index.html      # Main HTML structure
-├── styles.css      # Styling and layout
-├── script.js       # Prompt enhancement logic and functionality
-└── README.md       # This file
+├── index.html              # Prompt Enhancer - Main HTML structure
+├── styles.css              # Prompt Enhancer - Styling and layout
+├── script.js               # Prompt Enhancer - Logic and functionality
+├── image-converter.html    # Image Converter - Main HTML structure
+├── image-converter.css     # Image Converter - Styling and layout
+├── image-converter.js      # Image Converter - Processing logic
+└── README.md               # This file
 ```
 
 ## Browser Compatibility
 
-Works in all modern browsers:
+Both applications work in all modern browsers:
 - Chrome/Edge (latest)
 - Firefox (latest)
 - Safari (latest)
 - Opera (latest)
 
-Requires clipboard API support for copy/paste functionality.
+**Image Converter** requires Canvas API support (available in all modern browsers).
+**Prompt Enhancer** requires Clipboard API support for copy/paste functionality.
 
 ## Features in Detail
 
@@ -112,7 +179,7 @@ The application automatically adapts to different screen sizes, providing an opt
 ### Clean Output Format
 Enhanced prompts are formatted using Markdown-style headers and lists, making them easy to read and use.
 
-## Use Cases
+### Use Cases for Prompt Enhancer
 
 - **AI Chatbots**: Get better responses from ChatGPT, Claude, and other AI assistants
 - **Content Creation**: Generate more detailed content briefs
